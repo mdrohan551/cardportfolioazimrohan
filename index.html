@@ -6,99 +6,127 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CodeCraft Team</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Loader animation */
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
 </head>
 
-<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen py-10">
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-500 via-purple-200 to-white">
 
-  <!-- Team Name -->
-  <h1 class="text-md font-bold"> Team- </h1>
-  <h1 class="text-4xl font-extrabold text-gray-800 mb-10 text-orange-600">CodeCraft</h1>
-
-  <!-- Cards Container -->
-  <div class="flex flex-col sm:flex-row gap-10">
-
-    <!-- Card 1 -->
-    <div class="bg-white rounded-3xl shadow-2xl p-8 w-96 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
-      <img src="./images/gorib.png" alt="Rohan Hossain" class="w-32 h-32 rounded-full mb-6">
-      <h2 class="text-2xl font-bold mb-2">MD: Rohan Hossain</h2>
-      <p class="text-gray-600 mb-6 text-lg">MERN & Next.js Developer</p>
-      <div class="flex gap-6">
-
-        <!-- Facebook -->
-        <a href="https://www.facebook.com/rohanmohammad404" class="text-gray-600 hover:text-blue-600 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M22 12c0-5.522-4.478-10-10-10S2 6.478 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.988H7.898v-2.89h2.54V9.797c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.196 2.238.196v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562v1.875h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
-          </svg>
-        </a>
-
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/rohanmohammad/" class="text-gray-600 hover:text-blue-400 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.026-3.064-1.866-3.064-1.867 0-2.153 1.459-2.153 2.968v5.7h-3v-10h2.881v1.367h.041c.401-.758 1.379-1.556 2.838-1.556 3.036 0 3.597 2 3.597 4.59v5.599z" />
-          </svg>
-        </a>
-
-        <!-- GitHub -->
-        <a href="https://github.com/mdrohan551" class="text-gray-600 hover:text-gray-800 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.416-4.042-1.416-.546-1.387-1.333-1.757-1.333-1.757-1.089-.744.083-.729.083-.729 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.305-5.466-1.332-5.466-5.931 0-1.31.469-2.381 1.236-3.221-.124-.303-.536-1.527.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.289-1.552 3.294-1.23 3.294-1.23.655 1.649.243 2.873.12 3.176.77.84 1.234 1.911 1.234 3.221 0 4.609-2.807 5.624-5.479 5.921.43.37.823 1.096.823 2.21 0 1.595-.014 2.883-.014 3.273 0 .322.216.694.825.576 4.765-1.588 8.199-6.084 8.199-11.386 0-6.627-5.373-12-12-12z" />
-          </svg>
-        </a>
-
-        <!-- Website Link (Globe) -->
-        <a href="https://rohanwebsite.com" target="_blank" class="text-gray-600 hover:text-green-600 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-            stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round"
-              d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c2.21 4 2.21 16 0 20M12 2c-2.21 4-2.21 16 0 20" />
-          </svg>
-        </a>
-
-      </div>
-    </div>
-
-    <!-- Card 2 -->
-    <div class="bg-white rounded-3xl shadow-2xl p-8 w-96 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
-      <img src="./images/borolok.jpg" alt="Fawzul Azim" class="w-32 h-32 rounded-full mb-6">
-      <h2 class="text-2xl font-bold mb-2">MD: Fawzul Azim</h2>
-      <p class="text-gray-600 mb-6 text-lg">Software Engineer</p>
-      <div class="flex gap-6">
-        <a href="https://www.facebook.com/MDFAWJULAZIMHASSAN"
-          class="text-gray-600 hover:text-blue-600 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M22 12c0-5.522-4.478-10-10-10S2 6.478 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.988H7.898v-2.89h2.54V9.797c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.196 2.238.196v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562v1.875h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
-          </svg>
-        </a>
-        <a href="https://www.linkedin.com/in/mdfawjulazim" class="text-gray-600 hover:text-blue-400 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.026-3.064-1.866-3.064-1.867 0-2.153 1.459-2.153 2.968v5.7h-3v-10h2.881v1.367h.041c.401-.758 1.379-1.556 2.838-1.556 3.036 0 3.597 2 3.597 4.59v5.599z" />
-          </svg>
-        </a>
-        <a href="https://github.com/MdFawjulAzim" class="text-gray-600 hover:text-gray-800 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.416-4.042-1.416-.546-1.387-1.333-1.757-1.333-1.757-1.089-.744.083-.729.083-.729 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.305-5.466-1.332-5.466-5.931 0-1.31.469-2.381 1.236-3.221-.124-.303-.536-1.527.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.289-1.552 3.294-1.23 3.294-1.23.655 1.649.243 2.873.12 3.176.77.84 1.234 1.911 1.234 3.221 0 4.609-2.807 5.624-5.479 5.921.43.37.823 1.096.823 2.21 0 1.595-.014 2.883-.014 3.273 0 .322.216.694.825.576 4.765-1.588 8.199-6.084 8.199-11.386 0-6.627-5.373-12-12-12z" />
-          </svg>
-        </a>
-
-        <!-- Website Link (Globe) -->
-        <a href="https://azimemil.xyz" target="_blank" class="text-gray-600 hover:text-green-600 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-            stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round"
-              d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c2.21 4 2.21 16 0 20M12 2c-2.21 4-2.21 16 0 20" />
-          </svg>
-        </a>
-
-      </div>
-    </div>
-
+  <!-- Loader -->
+  <div id="loader" class="fixed inset-0 bg-white flex flex-col items-center justify-center z-50 transition-opacity duration-700">
+    <div class="w-16 h-16 border-4 border-purple-500 border-t-transparent rounded-full animate-spin"></div>
+    <p class="mt-4 text-purple-700 font-semibold">Loading CodeCraft Team...</p>
   </div>
+
+  <!-- Original Content -->
+  <div id="mainContent" class="opacity-0 transition-opacity duration-700 w-full">
+    <div class="bg-white w-[90%] max-w-[1300px] mx-auto rounded-[2rem] py-20 px-10 shadow-xl">
+      <!-- Section Header -->
+      <div class="text-center space-y-4 mb-14">
+        <span class="text-[10px] text-purple-700 bg-purple-500/20 px-3 py-[3px] rounded-full">We’re the CodeCraft Team</span>
+        <h2 class="text-4xl font-extrabold text-purple-700">CodeCraft</h2>
+        <p class="text-gray-500 max-w-[700px] mx-auto">
+          We are a passionate and creative team dedicated to turning ideas into reality. Our focus is on delivering
+          innovative digital solutions through teamwork, technology, and design excellence.
+        </p>
+      </div>
+
+      <!-- Team Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Rohan -->
+        <div class="p-6 bg-gray-50 rounded-xl shadow-lg hover:shadow-lg hover:-translate-y-2 transition cursor-pointer text-center">
+          <img src="./images/gorib.png" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" alt="Rohan">
+          <h3 class="font-extrabold text-lg">MD: Rohan Hossain</h3>
+          <p class="text-purple-600 text-sm font-semibold">MERN & Next.js Developer</p>
+          <div class="flex gap-6 justify-center pt-5 text-gray-600">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/rohanmohammad404" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-blue-600" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M22.675 0h-21.35C.597 0 0 .597 0 1.333v21.334C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.662-4.788 1.325 0 2.463.099 2.794.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.762v2.311h3.587l-.467 3.622h-3.12V24h6.116c.728 0 1.324-.597 1.324-1.333V1.333C24 .597 23.403 0 22.675 0z" />
+              </svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/rohanmohammad/" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-blue-700" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M4.98 3.5C4.98 5 3.9 6 2.5 6S0 5 0 3.5C0 2 1.08 1 2.48 1S4.98 2 4.98 3.5zM.22 8.5h4.56V24H.22V8.5zM8.64 8.5h4.37v2.1h.06c.61-1.16 2.12-2.4 4.36-2.4 4.67 0 5.53 3.07 5.53 7.07V24h-4.56v-6.84c0-1.63-.03-3.73-2.27-3.73-2.28 0-2.63 1.78-2.63 3.62V24H8.64V8.5z" />
+              </svg>
+            </a>
+            <!-- GitHub -->
+            <a href="https://github.com/mdrohan551" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-gray-800" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.304 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577v-2.04c-3.338.724-4.033-1.416-4.033-1.416-.546-1.385-1.333-1.754-1.333-1.754-1.09-.744.084-.729.084-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.81 1.304 3.495.997.108-.776.418-1.305.762-1.605-2.665-.304-5.466-1.334-5.466-5.932 0-1.312.47-2.382 1.236-3.222-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.301 1.23a11.48 11.48 0 0 1 3.003-.404c1.02.005 2.045.138 3.003.404 2.291-1.552 3.297-1.23 3.297-1.23.655 1.653.242 2.873.12 3.176.77.84 1.235 1.91 1.235 3.222 0 4.61-2.803 5.625-5.475 5.921.43.37.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 22.092 24 17.592 24 12.297 24 5.67 18.627.297 12 .297z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Azim -->
+        <div class="p-6 bg-gray-50 shadow-lg rounded-xl hover:shadow-lg hover:-translate-y-2 transition cursor-pointer text-center">
+          <img src="./images/borolok.jpg" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" alt="Azim">
+          <h3 class="font-extrabold text-lg">MD: Fawzul Azim</h3>
+          <p class="text-purple-600 text-sm font-semibold">Software Engineer</p>
+           <div class="flex gap-6 justify-center pt-5 text-gray-600">
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/MDFAWJULAZIMHASSAN" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-blue-600" fill="currentColor"
+              viewBox="0 0 24 24">
+              <path
+                d="M22.675 0h-21.35C.597 0 0 .597 0 1.333v21.334C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.662-4.788 1.325 0 2.463.099 2.794.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.762v2.311h3.587l-.467 3.622h-3.12V24h6.116c.728 0 1.324-.597 1.324-1.333V1.333C24 .597 23.403 0 22.675 0z" />
+            </svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/mdfawjulazim" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-blue-700" fill="currentColor"
+              viewBox="0 0 24 24">
+              <path
+                d="M4.98 3.5C4.98 5 3.9 6 2.5 6S0 5 0 3.5C0 2 1.08 1 2.48 1S4.98 2 4.98 3.5zM.22 8.5h4.56V24H.22V8.5zM8.64 8.5h4.37v2.1h.06c.61-1.16 2.12-2.4 4.36-2.4 4.67 0 5.53 3.07 5.53 7.07V24h-4.56v-6.84c0-1.63-.03-3.73-2.27-3.73-2.28 0-2.63 1.78-2.63 3.62V24H8.64V8.5z" />
+            </svg>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/MdFawjulAzim" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-gray-800" fill="currentColor"
+              viewBox="0 0 24 24">
+              <path
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.304 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577v-2.04c-3.338.724-4.033-1.416-4.033-1.416-.546-1.385-1.333-1.754-1.333-1.754-1.09-.744.084-.729.084-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.81 1.304 3.495.997.108-.776.418-1.305.762-1.605-2.665-.304-5.466-1.334-5.466-5.932 0-1.312.47-2.382 1.236-3.222-.123-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.301 1.23a11.48 11.48 0 0 1 3.003-.404c1.02.005 2.045.138 3.003.404 2.291-1.552 3.297-1.23 3.297-1.23.655 1.653.242 2.873.12 3.176.77.84 1.235 1.91 1.235 3.222 0 4.61-2.803 5.625-5.475 5.921.43.37.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 22.092 24 17.592 24 12.297 24 5.67 18.627.297 12 .297z" />
+            </svg>
+          </a>
+          <!-- Website -->
+          <a href="https://azimemil.xyz" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hover:text-green-600" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 2a10 10 0 1010 10A10.011 10.011 0 0012 2zm0 18a8 8 0 118-8 8.009 8.009 0 01-8 8zm0-14a6 6 0 106 6 6.007 6.007 0 00-6-6z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2 12h20M12 2v20" />
+            </svg>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Loader JS -->
+  <script>
+    window.addEventListener("load", function () {
+      const loader = document.getElementById("loader");
+      const mainContent = document.getElementById("mainContent");
+      loader.style.opacity = "0";
+      setTimeout(() => loader.style.display = "none", 700);
+      mainContent.style.opacity = "1";
+    });
+  </script>
 
 </body>
 
